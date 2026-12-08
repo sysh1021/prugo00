@@ -354,6 +354,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offse
 .tbd{background:var(--marker);padding:0 6px;font-weight:600}
 .quote .row dd{white-space:normal}
 .quote .row dt{white-space:nowrap}
+.f-hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
 .quote .row dd{text-align:right}
 @media(max-width:700px){.quote .row{grid-template-columns:auto minmax(0,1fr)}}
 .mail-body{padding:18px 20px}
@@ -598,7 +599,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offse
         <div class="row"><dt>부부가 함께</dt><dd>2인에 1인 교육비</dd></div>
         <div class="row"><dt>장비 지원 (이번 기수)</dt><dd>약 100만 원 상당</dd></div>
         <div class="row row-free"><dt>사연 선정 시 (3분 중 1분)</dt><dd>기본 교육비 <strong>무료</strong></dd></div>
-        <div class="row"><dt>교육 요일·시간</dt><dd>기수 확정 후 일정 안내 (평일 저녁~밤 중심)</dd></div>
+        <div class="row"><dt>교육 요일·시간</dt><dd>기수 확정 후 일정 안내</dd></div>
         <div class="row"><dt>장소</dt><dd>서울 금천구 푸르고 사무실 + 서울·수도권 고객사 현장</dd></div>
         <div class="row"><dt>수료 후</dt><dd>독립 창업 (협력 여부는 상담 때 안내)</dd></div>
       </dl>
@@ -645,6 +646,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offse
         </fieldset>
       </div>
       <label class="f-field"><span>사연 <em>*</em></span><textarea name="story" rows="7" required placeholder="왜 이 일을 배우고 싶은지, 지금 어떤 상황인지 본인의 말로 편하게 적어 주세요. 양식은 없습니다."></textarea></label>
+      <div class="f-hp" aria-hidden="true"><label>웹사이트 <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
       <label class="f-agree"><input type="checkbox" name="agree" required> <span>[필수] 개인정보 수집·이용에 동의합니다. <small>수집 항목: 이름·연락처·지역·사연 / 목적: 교육 지원자 검토와 개별 연락, 다음 기수 모집 안내 / 보관: 선발 종료 후 6개월 이내 파기</small></span></label>
       <button class="btn f-submit" type="submit">사연 보내기</button>
       <p class="f-status" id="f-status" role="status" aria-live="polite"></p>
